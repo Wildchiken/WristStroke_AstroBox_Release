@@ -3,7 +3,7 @@
     "id": "io.github.wildchiken.wriststroke",
     "restype": "quick_app",
     "name": "一笔画",
-    "description": "这一笔，你能走到底吗？\n\n每个格子只能走一次，走进死胡同就输。\n开头随手就过，后来要按数字踩、拿钥匙开锁、钻传送门，还有橡皮怪沿着你的线追上来。\n\n【闯关】五个世界 75 关，画完是小鸡、灯塔、火箭\n【无尽】走死就结束，看你能连胜几关\n【今天】每天一关新的\n\n强制付费，一次买断，全部内容都能玩。\n没有广告，没有内购，不用联网。",
+    "description": "这一笔，你能走到底吗？\n\n每个格子只能走一次，走进死胡同就输。\n开头随手就过，后来要按数字踩、拿钥匙开锁、钻传送门，还有橡皮怪沿着你的线追上来。\n\n【闯关】五个世界 75 关，花样越来越多\n【无尽】走死就结束，看你能连胜几关\n【今天】每天一关新的\n\n强制付费，一次买断，全部内容都能玩。\n没有广告，没有内购，不用联网。",
     "preview": [
       "media/preview1.png",
       "media/preview2.png",
@@ -32,7 +32,7 @@
     "xmrw5": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -43,7 +43,7 @@
     "xmrw5xring": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -54,7 +54,7 @@
     "xmrw6": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -65,7 +65,7 @@
     "xmb10": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -76,7 +76,7 @@
     "xmb10nfc": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -87,7 +87,7 @@
     "xmb10p": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -98,7 +98,7 @@
     "xmb11": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -109,7 +109,7 @@
     "xmb11nfc": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -120,7 +120,7 @@
     "xmb9": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -131,7 +131,7 @@
     "xmb9p": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -142,7 +142,7 @@
     "xmws3": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -153,7 +153,7 @@
     "xmws4xring": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -164,7 +164,7 @@
     "xmws441": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -175,7 +175,7 @@
     "xmws4": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -186,7 +186,7 @@
     "xmws541": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
@@ -197,7 +197,7 @@
     "xmws5": {
       "version": "1.0.0",
       "file_name": "downloads/io.github.wildchiken.wriststroke.release.1.0.0.rpk",
-      "versionCode": 25,
+      "versionCode": 28,
       "updatelogs": [
         {
           "version": "1.0.0",
